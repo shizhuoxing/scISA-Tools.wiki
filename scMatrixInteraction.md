@@ -1,4 +1,4 @@
-## Single Cell Matrix Interaction Tools Set
+## Single Cell Matrix's Interaction Tools Set
 
 When analyzing the data from single-cell projects, we often encounter problems with single cell matrix's operation and visualization, because this type of analysis is not done by running a piece of software or a pipeline, but often need to cell regroup for a variety of custom to redraw, marker gene's searching, display and so on, for example through visual tools (such as a Loupe Browser) manually adjust and find cell subset, we may want to wait for the adjusted based on the results and Seurat tool joint analysis, most people are likely to be stuck in here, I've provided some of set tools here that might help.
 
