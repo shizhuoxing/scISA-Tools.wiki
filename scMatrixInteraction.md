@@ -31,13 +31,13 @@ sparse2text:
 ```
 
 ### Module2: extract single cell submatrix
-Here is an example for classifying CCS generate from PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
 
+Simply usage as below:
 ```
-perl extractSubMatrix.pl -bclist bclist -inputematrix inputematrix -outputmatrix outputmatrix
+perl extractSubMatrix.pl -bclist cellBC.list -inputematrix inpute.scMatrix.csv -outputmatrix output.scMatrix.csv
 ```
 
-`classify_by_primer` wraps a tool to detect full-length transcript from CCS base on PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
+`extractSubMatrix` read a specified cell barcode list and raw matrix to output  corresponding submatrix.
 
 ```
 $ perl classify_by_primer.pl -h
