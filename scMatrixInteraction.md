@@ -136,7 +136,7 @@ AAAGGGCTCACGGGAA.1,6.55049661890969,-0.29915610486528
 AAAGTGAAGAACCCGA.1,-5.21047492726341,-3.34223226243517
 ```
 
-There is another situation too, if we want to use Seurat to cell clustering result through Loupe?
+There is another situation too, if we want to use Seurat to generate all kinds of nicely heatmaps or other, corresponding to the hand-adjusted cell populations output from Loupe Browser?
 The `importCustomClusterInfo2Seurat` utility may help, simply usage as below:
 ```
 Rscript importCustomClusterInfo2Seurat.R scMatrixPath SampleName SampleName.cellBC_Categories.csv nocsv
