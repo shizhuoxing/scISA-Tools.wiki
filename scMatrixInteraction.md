@@ -136,6 +136,17 @@ AAAGGGCTCACGGGAA.1,6.55049661890969,-0.29915610486528
 AAAGTGAAGAACCCGA.1,-5.21047492726341,-3.34223226243517
 ```
 
+There is another situation too, if we want to use Seurat to cell clustering result through Loupe?
+The `importCustomClusterInfo2Seurat` utility may help, simply usage as below:
 ```
-Rscript importCustomClusterInfo2Seurat.R scMatrixPath SampleName ClusterFile nocsv
+Rscript importCustomClusterInfo2Seurat.R scMatrixPath SampleName SampleName.cellBC_Categories.csv nocsv
+```
+
+Below is code as core in `importCustomClusterInfo2Seurat` utility, and in most cases you will probably want to embed it in your program.
+```
+a<-read.csv(celltype,header=F)
+b<-as.factor(a[[2]])
+c<-as.factor(a[[1]])
+names(b)<-c
+ml6tpen@active.ident<-b
 ```
