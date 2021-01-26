@@ -6,7 +6,7 @@ When analyzing data for single-cell projects, we often encounter the problem of 
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### Module1: single cell full matrix transform
+###Module1: single cell full matrix transform
 
 **Case 1:** sparse matrix transform to full matrix in text
 ```
@@ -19,7 +19,7 @@ Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 ```
 
-### Module2: extract single cell submatrix
+###Module2: extract single cell submatrix
 Here is an example for classifying CCS generate from PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
 
 ```
@@ -41,7 +41,7 @@ Options:
         -help:                 print this help  
 ```
 
-### Module3: Seurat and Loupe Browser interaction
+###Module3: Seurat and Loupe Browser interaction
 ```
 /youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c  example.filtered_feature_bc_matrix.h5 -o ./test.h5  
 cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5  
