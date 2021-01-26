@@ -22,11 +22,11 @@ cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.
 
 Below is the filed position of parameters interpretation:
 ```
-**scMatrixPath**  
-**OutPutPath**  
-**SampleName**  
-**text2sparse**  
-**sparse2text**  
+**scMatrixPath:**  
+**OutPutPath:**  
+**SampleName:**  
+**text2sparse:**  
+**sparse2text:**  
 ```
 
 ### Module2: extract single cell submatrix
