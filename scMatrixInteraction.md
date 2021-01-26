@@ -1,4 +1,4 @@
-**single cell matrix interaction tools set**
+**Single Cell Matrix Interaction Tools Set**
 
 When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
 
