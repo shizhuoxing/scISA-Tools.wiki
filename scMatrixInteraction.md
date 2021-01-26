@@ -1,4 +1,4 @@
-# single cell matrix interaction
+### single cell matrix interaction
 
 Dependencies
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils
