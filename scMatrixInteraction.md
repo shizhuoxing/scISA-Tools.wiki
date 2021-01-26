@@ -6,7 +6,7 @@ When analyzing the data from single-cell projects, we often encounter problems w
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### Module1: single cell matrix format transform
+### Module1: single cell matrix's format transform
 
 **Case 1:** 10x genomics sparse matrix transform to text matrix
 ```
@@ -56,11 +56,11 @@ Options:
 ```
 
 ### Module3: Seurat and Loupe Browser interaction
-The `scMatrix2CellRangerH5` utility to convert matrix to CellRanger h5 format, than we using CellRanger reanalyze pipeline for PCA and cell clustering with default parameters, the resulting cloupe file was loaded to Loupe Browser for fine manual annotation cell type and tune adjustments.
+Simply usage as below:
 ```
-/youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c  example.filtered_feature_bc_matrix.h5 -o ./test.h5  
+/youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c example.filtered_feature_bc_matrix.h5 -o ./test.h5  
 ```
-
+The `scMatrix2CellRangerH5` utility can convert single cell matrix to CellRanger h5 format, than we using CellRanger reanalyze pipeline for PCA and cell clustering with default parameters, the resulting cloupe file can loaded to Loupe Browser for fine manual annotation cell type and tune adjustments.
 ```
 $ python scMatrix2CellRangerH5.py -h
 
@@ -79,6 +79,7 @@ optional arguments:
   --cellranger_path CELLRANGER_PATH
                         Main path of Cellrager.
 ```
+CellRanger reanalyze pipeline simply usage as below:
 ```
 cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5  
 ```
