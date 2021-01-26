@@ -37,7 +37,7 @@ Simply usage as below:
 perl extractSubMatrix.pl -bclist cellBC.list -inputematrix inpute.scMatrix.csv -outputmatrix output.scMatrix.csv
 ```
 
-`extractSubMatrix` read a specified cell barcode list and raw matrix to output  corresponding submatrix.
+The `extractSubMatrix` script read a specified cell barcode list file and raw matrix file to output  corresponding submatrix.
 
 ```
 $ perl classify_by_primer.pl -h
@@ -55,6 +55,7 @@ Options:
 ```
 
 ### Module3: Seurat and Loupe Browser interaction
+The `scMatrix2CellRangerH5` utility to convert matrix to CellRanger h5 format, than we using CellRanger reanalyze pipeline for PCA and cell clustering with default parameters, the resulting cloupe file was loaded to Loupe Browser for fine manual annotation cell type and tune adjustments.
 ```
 /youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c  example.filtered_feature_bc_matrix.h5 -o ./test.h5  
 ```
