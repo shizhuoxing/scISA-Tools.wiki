@@ -84,12 +84,16 @@ CellRanger reanalyze pipeline simply usage as below:
 cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5  
 ```
 
+Another situation, what if we want to visualize Seurat's cell clustering result through Loupe?
+The `exportSeuratProjection` may help, simply usage as below:
 ```
 Rscript exportSeuratProjection.R scMatrixPath SampleName OutPutPath csv
 ```
+The parameter like as `scMatrixTransform` utility, but you can using `csv` or `nocsv` for specified inpute matrix format as text or 10x genomics sparse matrix.
+The `exportSeuratProjection` utility output three file: `SampleName.cellBC_cluster.csv`, `SampleName.tsne_projection.csv` and `SampleName.umap_projection.csv`, you can upload `Import Categories` and `Import Projection` functions.
 
 ```
-$ head b0h1.cellBC_cluster.csv
+$ head SampleName.cellBC_Categories.csv
 
 AAACCCACACGTTGGC-1,1
 AAACGAACACGCTATA-1,1
@@ -104,7 +108,7 @@ AAAGTGACAGTCGCAC-1,4
 ```
 
 ```
-$ head b0h1.tsne_projection.csv
+$ head SampleName.tsne_projection.csv
 
 Barcode,tSNE_1,tSNE_2
 AAACCCACACGTTGGC.1,-25.932181202592,10.1796936967661
@@ -118,7 +122,7 @@ AAAGGGCTCACGGGAA.1,-11.3846824591546,12.417487153777
 AAAGTGAAGAACCCGA.1,27.1652136176708,-13.5881673957635
 ```
 ```
-$ head b0h1.umap_projection.csv
+$ head SampleName.umap_projection.csv
 
 Barcode,UMAP_1,UMAP_2
 AAACCCACACGTTGGC.1,7.59191040293679,1.68512090509871
@@ -133,6 +137,5 @@ AAAGTGAAGAACCCGA.1,-5.21047492726341,-3.34223226243517
 ```
 
 ```
-scMatrixPath SampleName OutPutPath
 Rscript importCustomClusterInfo2Seurat.R scMatrixPath SampleName ClusterFile nocsv
 ```
