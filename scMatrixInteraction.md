@@ -6,15 +6,17 @@ When analyzing data for single-cell projects, we often encounter the problem of 
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### single cell full matrix in text and sparse matrix format transform
+### single cell full matrix transform
 
-Case 1: sparse matrix transform full matrix in text
+**Case 1:** sparse matrix transform to full matrix in text
 ```
-Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ ./ test sparse2text  
+Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
 ```
 
+**Case 2:** text matrix transform to sparse matrix
 ```
-cd ./TEST && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
+Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
+cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 ```
 
 ### extract single cell submatrix
