@@ -9,9 +9,13 @@ CellRanger 3.1.0 or later
 ### single cell text full matrix and sparse matrix format transform
 scMatrixTransform.R
 
+```
 Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ ./ test sparse2text  
+```
 
+```
 cd ./TEST && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
+```
 
 ### extract single cell submatrix
 Here is an example for classifying CCS generate from PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
