@@ -6,6 +6,7 @@ When analyzing data for single-cell projects, we often encounter the problem of 
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
+### single cell text full matrix and sparse matrix format transform
 scMatrixTransform.R
 
 Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ ./ test sparse2text  
@@ -34,6 +35,7 @@ Options:
         -help:                 print this help  
 ```
 
+### Seurat and Loupe Browser interaction
 scMatrix2CellRangerH5.py  
 /youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c  example.filtered_feature_bc_matrix.h5 -o ./test.h5  
 cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5  
