@@ -82,7 +82,7 @@ cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5
 ```
 
 ```
-Rscript exportSeuratProjection.R test.matrix.csv b0h1 ./ csv
+Rscript exportSeuratProjection.R scMatrixPath SampleName OutPutPath csv
 ```
 
 ```
@@ -102,6 +102,7 @@ AAAGTGACAGTCGCAC-1,4
 
 ```
 $ head b0h1.tsne_projection.csv
+
 Barcode,tSNE_1,tSNE_2
 AAACCCACACGTTGGC.1,-25.932181202592,10.1796936967661
 AAACGAACACGCTATA.1,-5.53575454247617,13.2400707716667
@@ -129,7 +130,6 @@ AAAGTGAAGAACCCGA.1,-5.21047492726341,-3.34223226243517
 ```
 
 ```
-Rscript importCustomClusterInfo2Seurat.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ test2 b0h1.cellBC_cluster.csv nocsv
+scMatrixPath SampleName OutPutPath
+Rscript importCustomClusterInfo2Seurat.R scMatrixPath SampleName ClusterFile nocsv
 ```
-exportSeuratProjection.R  
-importCustomClusterInfo2Seurat.R
