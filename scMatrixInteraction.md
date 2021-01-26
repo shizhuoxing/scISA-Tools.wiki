@@ -17,6 +17,7 @@ Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName sparse2text
 ```
 Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName text2sparse  
 ```
+```
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 ```
 
