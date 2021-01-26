@@ -17,11 +17,12 @@ Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName sparse2text
 ```
 Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName text2sparse  
 ```
+DropletUtils output seem's to be old-fashioned 10x sparse matrix format, bleow have a adjustment in command line:
 ```
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 ```
 
-Below is the filed position of parameters interpretation:
+Below is the interpretation of each position parameters:
 ```
 scMatrixPath:  
 OutPutPath:  
