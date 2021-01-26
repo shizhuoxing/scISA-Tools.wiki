@@ -1,10 +1,16 @@
 ### single cell matrix interaction
 
-Dependencies
+When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
+
+### Dependencies
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils
+
 CellRanger 3.1.0 or later
 
 scMatrixTransform.R
+
+Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ ./ test sparse2text
+
 cd ./TEST && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *
 
 extractSubMatrix.pl
