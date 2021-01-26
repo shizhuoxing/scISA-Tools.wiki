@@ -14,6 +14,7 @@ cd ./TEST && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv 
 
 extractSubMatrix.pl
 
+```
 Despriprion: extract single cell submatrix of specified cell barcode list.  
 Author: shizhuoxing@dingtalk.com  
 Data: 20210126  
@@ -24,6 +25,7 @@ Options:
         -inputematrix*:        raw matrix in text format  
         -outputmatrix*:        output submatrix in text format  
         -help:                 print this help  
+```
 
 scMatrix2CellRangerH5.py  
 /youpath/cellranger-3.1.0/miniconda-cr-cs/4.3.21-miniconda-cr-cs-c10/bin/python scMatrix2CellRangerH5.py –m ./TEST -c  example.filtered_feature_bc_matrix.h5 -o ./test.h5  
