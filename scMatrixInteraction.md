@@ -24,11 +24,11 @@ cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.
 
 Below is the interpretation of each position parameters:
 ```
-scMatrixPath:  
-OutPutPath:  
-SampleName:  
-text2sparse:  
-sparse2text:  
+scMatrixPath: matrix dir, specified to text matrix or sparse matrix dir   
+OutPutPath: output dir  
+SampleName: sample name, without Spaces 
+text2sparse: "Fixed writing", control text matrix to sparse matrix   
+sparse2text: "Fixed writing", control sparse matrix to text matrix  
 ```
 
 ### Module2: extract single cell submatrix
