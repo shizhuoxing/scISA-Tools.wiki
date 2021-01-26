@@ -8,12 +8,12 @@ CellRanger 3.1.0 or later
 
 ### Module1: single cell full matrix transform
 
-**Case 1:** sparse matrix transform to full matrix in text
+**Case 1:** 10x genomics sparse matrix transform to full matrix in text
 ```
 Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
 ```
 
-**Case 2:** text matrix transform to sparse matrix
+**Case 2:** text matrix transform to 10x genomics sparse matrix
 ```
 Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
