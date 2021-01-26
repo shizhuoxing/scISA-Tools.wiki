@@ -1,23 +1,23 @@
 ## Single Cell Matrix's Interaction Tools Set
 
-When analyzing the data from single-cell projects, we often encounter problems with single cell matrix's operation and visualization, because this type of analysis is not done by running a piece of software or a pipeline, but often need to cell regroup for a variety of custom to redraw, marker gene's searching, display and so on, for example through visual tools (such as a Loupe Browser) manually adjust and find cell subset, we may want to wait for the adjusted based on the results and Seurat tool joint analysis, most people are likely to be stuck in here, I've provided some of set tools here that might help.
+When analyzing the single-cell data, we often encounter problems with single cell matrix's operation and visualization, because single cell omics analysis is not done just by running a software or a pipeline, but often need to cell group for a variety of custom to redraw, marker gene's searching, marker gene's display and so on, for example through visual tools (such as a Loupe Browser) manually adjust and find cell subset, and we may want to joint analysis with Seurat, most people are likely to be stuck in here, now, I've provided some of set tools here that might help.
 
 ### Dependencies  
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### Module1: single cell matrix's format transform
+### Module1: single cell matrix's format transform  
 
-**Case 1:** 10x genomics sparse matrix transform to text matrix
+**Case 1:** 10x genomics sparse matrix transform to text matrix  
 ```
 Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName sparse2text  
 ```
 
-**Case 2:** text matrix transform to 10x genomics sparse matrix
+**Case 2:** text matrix transform to 10x genomics sparse matrix  
 ```
 Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName text2sparse  
 ```
-DropletUtils output seem's to be old-fashioned 10x sparse matrix format, bleow have a adjustment in command line:
+The `DropletUtils` output seem's to be old-fashioned 10x sparse matrix format, bleow have an adjustment in command line:  
 ```
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 ```
