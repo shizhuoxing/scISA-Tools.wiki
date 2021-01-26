@@ -1,4 +1,4 @@
-### single cell matrix interaction tools set
+**single cell matrix interaction tools set**
 
 When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
 
@@ -6,9 +6,9 @@ When analyzing data for single-cell projects, we often encounter the problem of 
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### single cell text full matrix and sparse matrix format transform
-scMatrixTransform.R
+### single cell full matrix in text and sparse matrix format transform
 
+Case 1: sparse matrix transform full matrix in text
 ```
 Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatrixInteraction/TestMatrix/ ./ test sparse2text  
 ```
