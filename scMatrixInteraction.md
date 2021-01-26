@@ -2,7 +2,7 @@
 
 When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
 
-**Dependencies**
+**Dependencies**  
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
