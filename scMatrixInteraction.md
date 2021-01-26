@@ -40,6 +40,8 @@ perl extractSubMatrix.pl -bclist bclist -inputematrix inputematrix -outputmatrix
 `classify_by_primer` wraps a tool to detect full-length transcript from CCS base on PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
 
 ```
+$ perl classify_by_primer.pl -h
+
 Despriprion: extract single cell submatrix of specified cell barcode list.  
 Author: shizhuoxing@dingtalk.com  
 Data: 20210126  
@@ -58,6 +60,8 @@ Options:
 ```
 
 ```
+$ python scMatrix2CellRangerH5.py -h
+
 usage: scMatrix2CellRangerH5.py [-h] -m MATRIX -c CRH5 -o OUTPUT
                                 [--cellranger_path CELLRANGER_PATH]
 
