@@ -1,4 +1,4 @@
-* * * * * * * *single cell matrix interaction tools set
+## single cell matrix interaction tools set
 
 When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
 
@@ -12,7 +12,14 @@ Rscript scMatrixTransform.R /home/zyserver/shizhuoxing/project/ISA-tools/scMatri
 
 cd ./TEST && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
 
-extractSubMatrix.pl
+### extract single cell submatrix
+Here is an example for classifying CCS generate from PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
+
+```
+perl extractSubMatrix.pl -bclist bclist -inputematrix inputematrix -outputmatrix outputmatrix
+```
+
+`classify_by_primer` wraps a tool to detect full-length transcript from CCS base on PacBio original scIsoSeq library construction protocol with 10X genomics and BGI patented HIT-scISOseq library construction protocol with 10X genomics.
 
 ```
 Despriprion: extract single cell submatrix of specified cell barcode list.  
