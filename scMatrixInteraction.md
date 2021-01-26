@@ -85,7 +85,7 @@ cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5
 ```
 
 Another situation, what if we want to visualize Seurat's cell clustering result through Loupe?  
-The `exportSeuratProjection` may help, simply usage as below:  
+The `exportSeuratProjection` utility may help, simply usage as below:  
 ```
 Rscript exportSeuratProjection.R scMatrixPath SampleName OutPutPath csv
 ```
