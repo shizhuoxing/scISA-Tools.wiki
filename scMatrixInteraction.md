@@ -84,13 +84,13 @@ CellRanger reanalyze pipeline simply usage as below:
 cellranger reanalyze --id=TEST --matrix=./test.h5 --localcores=5  
 ```
 
-Another situation, what if we want to visualize Seurat's cell clustering result through Loupe?
-The `exportSeuratProjection` may help, simply usage as below:
+Another situation, what if we want to visualize Seurat's cell clustering result through Loupe?  
+The `exportSeuratProjection` may help, simply usage as below:  
 ```
 Rscript exportSeuratProjection.R scMatrixPath SampleName OutPutPath csv
 ```
-The parameter like as `scMatrixTransform` utility, but you can using `csv` or `nocsv` for specified inpute matrix format as text or 10x genomics sparse matrix.
-The `exportSeuratProjection` utility output three file: `SampleName.cellBC_cluster.csv`, `SampleName.tsne_projection.csv` and `SampleName.umap_projection.csv`, you can upload `Import Categories` and `Import Projection` functions.
+The parameter like as `scMatrixTransform` utility, but you can using `csv` or `nocsv` for specified inpute matrix format as text or 10x genomics sparse matrix.  
+The `exportSeuratProjection` utility output three files: `SampleName.cellBC_cluster.csv`, `SampleName.tsne_projection.csv` and `SampleName.umap_projection.csv`, you can upload in Loupe Browser via `Import Categories` and `Import Projection` functions.
 
 ```
 $ head SampleName.cellBC_Categories.csv
