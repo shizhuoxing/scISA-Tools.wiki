@@ -1,22 +1,32 @@
-## **Single Cell Matrix Interaction Tools Set**
+## Single Cell Matrix Interaction Tools Set
 
 When analyzing data for single-cell projects, we often encounter the problem of manipulating and visualizing the matrix, and often need to manually adjust and find subsets of cells through visualization tools such as Loupe Browser
 
-**Dependencies**  
+### Dependencies  
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
 CellRanger 3.1.0 or later  
 
-### Module1: single cell full matrix transform
+### Module1: single cell matrix format transform
 
-**Case 1:** 10x genomics sparse matrix transform to full matrix in text
+**Case 1:** 10x genomics sparse matrix transform to text matrix
 ```
-Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
+Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName sparse2text  
 ```
 
 **Case 2:** text matrix transform to 10x genomics sparse matrix
 ```
-Rscript scMatrixTransform.R scMatrixPathc OutPutPath SampleName sparse2text  
+Rscript scMatrixTransform.R scMatrixPath OutPutPath SampleName text2sparse  
+```
 cd OutPutPath && awk '{print $1"\t"$2"\tGene Expression"}' genes.tsv > features.tsv && rm genes.tsv && sed -i 's/\./\-/' barcodes.tsv && gzip *  
+```
+
+Below is the filed position of parameters interpretation:
+```
+**scMatrixPath**  
+**OutPutPath**  
+**SampleName**  
+**text2sparse**  
+**sparse2text**  
 ```
 
 ### Module2: extract single cell submatrix
