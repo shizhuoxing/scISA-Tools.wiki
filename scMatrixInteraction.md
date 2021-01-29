@@ -1,6 +1,6 @@
 ## Single Cell Matrix's Interaction Tools Set
 
-When analyzing the single-cell data, we often encounter problems with single cell matrix's operation and visualization, because single cell omics analysis is not done just by running a software or a pipeline, but often need to cell group for a variety of custom to redraw, marker gene's searching, marker gene's display and so on, for example through visual tools (such as a Loupe Browser) manually adjust and find cell subset, and we may want to joint analysis with Seurat, most people are likely to be stuck in here, now, I've provided some of set tools here that might help.
+When analyzing the single-cell data, we often encounter problems with single cell matrix's operation and visualization, because single cell omics analysis is not done just by running a software or a pipeline, but often need to cell group for a variety of custom to redraw, marker gene's searching, marker gene's display and so on, for example through visual tools (such as a Loupe Browser) manually adjust and find cell subset. On the other side, we may want to joint analysis with Seurat and Loupe, most people are likely to be stuck in here because the data of these two software cannot import each other, now, I've provided some of set tools here that might help.
 
 ### Dependencies  
 R-3.4.1 or later with ggplot2 | gridExtra | grid | Seurat | DropletUtils  
