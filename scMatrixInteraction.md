@@ -41,7 +41,7 @@ perl extractSubMatrix.pl -bclist cellBC.list -inputematrix inpute.scMatrix.csv -
 The `extractSubMatrix` script read a specified cell barcode list file and raw matrix file to output  corresponding submatrix.
 
 ```
-$ perl classify_by_primer.pl -h
+$ perl extractSubMatrix.pl -h
 
 Despriprion: extract single cell submatrix of specified cell barcode list.  
 Author: shizhuoxing@dingtalk.com  
